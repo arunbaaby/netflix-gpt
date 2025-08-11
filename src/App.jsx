@@ -1,8 +1,14 @@
+import { Outlet } from 'react-router-dom';
 import './App.css'
+import Body from './components/Body';
+import Header from './components/Header'
 
-const App = ()=>{
+const App = () => {
   return (
-    <h1>hello</h1>
+    <div className='mx-[9.25rem]'>
+      <Header/>
+      <Outlet/> 
+    </div>
   )
 }
 
